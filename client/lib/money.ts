@@ -1,0 +1,5 @@
+const ones = ["","One","Two","Three","Four","Five","Six","Seven","Eight","Nine","Ten","Eleven","Twelve","Thirteen","Fourteen","Fifteen","Sixteen","Seventeen","Eighteen","Nineteen"]; 
+const tens = ["","","Twenty","Thirty","Forty","Fifty","Sixty","Seventy","Eighty","Ninety"]; 
+function chunk(n:number){const parts:string[]=[];const units=[[1e9,'Billion'],[1e6,'Million'],[1e3,'Thousand']];let rem=n;for(const [v,l] of units as any){if(rem>=v){parts.push(`${toHundreds(Math.floor(rem/v))} ${l}`);rem%=v;}}if(rem>0)parts.push(toHundreds(rem));return parts.join(' ').trim();}
+function toHundreds(n:number){let s='';if(n>=100){s+=`${ones[Math.floor(n/100)]} Hundred `;n%=100;}if(n>=20){s+=`${tens[Math.floor(n/10)]} `;n%=10;}if(n>0){s+=ones[n];}return s.trim();}
+export function etbToWords(amount:number){const birr=Math.floor(amount);const cents=Math.round((amount-birr)*100);const head = birr===0? 'Zero' : chunk(birr); const tail = cents? ` and ${toHundreds(cents)} Cents` : '' ; return `${head} Ethiopian Birr${tail}`;}

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" fill="none">
+  <!-- Base guides -->
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="240" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0057D9" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#0057D9" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="240" y1="0" x2="0" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F0F0F0" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" x="0" y="0" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.6" fill="#0057D9" fill-opacity="0.05"/>
+    </pattern>
+  </defs>
+
+  <!-- ultra subtle dot texture -->
+  <rect x="0" y="0" width="240" height="240" fill="url(#dots)"/>
+
+  <!-- gentle waves (seamless edges) -->
+  <path d="M-40 40 C 10 20, 30 60, 80 40 C 130 20, 150 60, 200 40 C 250 20, 270 60, 320 40" stroke="#0057D9" stroke-opacity="0.08" stroke-width="1" fill="none"/>
+  <path d="M-40 120 C 10 100, 30 140, 80 120 C 130 100, 150 140, 200 120 C 250 100, 270 140, 320 120" stroke="#0057D9" stroke-opacity="0.06" stroke-width="1" fill="none"/>
+  <path d="M-40 200 C 10 180, 30 220, 80 200 C 130 180, 150 220, 200 200 C 250 180, 270 220, 320 200" stroke="#0057D9" stroke-opacity="0.05" stroke-width="1" fill="none"/>
+
+  <!-- minimalist circles -->
+  <circle cx="40" cy="40" r="14" stroke="#0057D9" stroke-opacity="0.12" stroke-width="1"/>
+  <circle cx="200" cy="60" r="10" stroke="#0057D9" stroke-opacity="0.10" stroke-width="1"/>
+  <circle cx="70" cy="190" r="12" stroke="#0057D9" stroke-opacity="0.08" stroke-width="1"/>
+  <circle cx="180" cy="170" r="16" stroke="#0057D9" stroke-opacity="0.08" stroke-width="1"/>
+
+  <!-- Ethiopian-inspired subtle star/rosette (very light) -->
+  <g transform="translate(120 120)" stroke="#0057D9" stroke-opacity="0.08" stroke-width="1">
+    <polygon points="0,-16 4,-4 16,0 4,4 0,16 -4,4 -16,0 -4,-4" fill="none"/>
+    <circle r="6" fill="none"/>
+  </g>
+
+  <!-- fine lines / geometry grid -->
+  <path d="M0 0 L240 240" stroke="#0057D9" stroke-opacity="0.03"/>
+  <path d="M240 0 L0 240" stroke="#0057D9" stroke-opacity="0.03"/>
+  <path d="M120 0 L120 240" stroke="#0057D9" stroke-opacity="0.03"/>
+  <path d="M0 120 L240 120" stroke="#0057D9" stroke-opacity="0.03"/>
+
+  <!-- soft diagonals for depth -->
+  <rect x="0" y="0" width="240" height="240" fill="url(#g1)"/>
+  <rect x="0" y="0" width="240" height="240" fill="url(#g2)"/>
+</svg>
